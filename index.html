@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condicionais</title>
+</head>
+<body>
+    <script>
+        
+        if(2 > 4){
+            console.log("Dois é maior!");
+        }else if(){
+
+        }else{
+            console.log("Dois é menor!");
+        }
+
+        
+         let horario = prompt("Digite um horario: ");
+
+        if(horario >= 18){
+            console.log("Boa noite");
+        }else if(horario >= 12){
+            console.log("Boa tarde");
+        }else{
+            console.log("Bom dia");
+        }
+
+
+
+        let idade = prompt("Digite sua idade: ");
+
+        if(idade >= 18){
+            console.log("Maior de Idade");
+        }else{
+            console.log("Menor de Idade");
+        }
+
+
+        let nota = prompt("Digite sua nota: ");
+
+        if(nota >= 7){
+            console.log("Aprovado");
+        }else if(nota >= 5){
+            console.log("Recuperação");
+        }else{
+            console.log("Reprovado");
+        }
+
+
+        let n1 = Number( prompt("Digite sua nota: "));
+        let n2 = Number( prompt("Digite sua nota: "));
+        let n3 = Number( prompt("Digite sua nota: "));
+
+        let media = (n1 + n2 + n3)/3;
+        console.log(media);
+
+        if (media >= 7){
+            console.log("Aprovado");
+        } else if (media >= 5){
+            console.log("Recuperação");
+        }else {
+            console.log("Reprovado");
+        }
+        Funções
+
+        let a = 5;
+        let b = 5;
+
+        function somar (){
+            return a + b;
+        }
+        console.log(somar());
+
+        function somar (a,  b){
+            return a + b;
+        }
+        console.log(somar (5, 15));
+        let nome = prompt("Digite seu nome: ");
+
+        function saudacao(nome){
+            console.log("Seja bem vindo, " + nome);
+        }
+        saudacao(Manu);
+        saudacao(Taci Baitz);
+        saudacao(Duda);
+        saudacao(Anna Carol);
+        saudacao(Dorval);
+        saudacao(Marcia);
+    </script>
+</body>
+</html>
